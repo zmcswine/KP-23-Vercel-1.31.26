@@ -1,0 +1,132 @@
+:root {
+  --bg: #06060a;
+  --panel: rgba(255, 255, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.12);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.65);
+  --pink: #ff4fd8;
+  --kp-accent: #ff4fd8;
+  --kp-accent2: #b000ff;
+}
+
+/* Screen-reader only */
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+* { box-sizing: border-box; }
+html, body { padding: 0; margin: 0; background-image: linear-gradient(rgba(6,6,10,0.72), rgba(6,6,10,0.9)), url("/images/kp-youtube-banner.png"); background-size: cover; background-position: center; background-attachment: fixed; color: var(--text);
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+a { color: inherit; text-decoration: none; }
+.container { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+.nav { position: sticky; top: 0; z-index: 50; backdrop-filter: blur(10px);
+  background: rgba(6,6,10,0.65); border-bottom: 1px solid var(--border); }
+.navInner { display:flex; align-items:center; justify-content:space-between; padding: 14px 0; gap: 12px; }
+.brand { display:flex; align-items:center; gap: 10px; font-weight: 800; letter-spacing: 0.5px; }
+.brandBadge { width: 34px; height: 34px; border-radius: 10px;
+  background: linear-gradient(135deg, rgba(255,79,216,0.45), rgba(255,255,255,0.08));
+  border: 1px solid var(--border); display:grid; place-items:center; font-weight: 900; }
+.links { display:flex; gap: 14px; flex-wrap: wrap; }
+.link { padding: 8px 10px; border-radius: 10px; border: 1px solid transparent; color: var(--muted); }
+.link:hover { border-color: var(--border); color: var(--text); }
+.hero { padding: 54px 0 28px; }
+.heroGrid { display:grid; gap: 18px; grid-template-columns: 1.2fr 0.8fr; align-items: stretch; }
+@media (max-width: 900px) { .heroGrid { grid-template-columns: 1fr; } }
+.card { border: 1px solid var(--border); background: var(--panel); border-radius: 20px; padding: 22px; }
+.h1 { font-size: clamp(36px, 4vw, 56px); line-height: 1.02; margin: 0; letter-spacing: -0.5px; }
+.sub { margin-top: 12px; color: var(--muted); font-size: 16px; line-height: 1.6; }
+.ctas { margin-top: 18px; display:flex; gap: 10px; flex-wrap: wrap; }
+.btn { border-radius: 14px; padding: 11px 14px; border: 1px solid var(--border);
+  background: rgba(255,255,255,0.06); font-weight: 700; display:inline-block; }
+.btnPrimary { background: linear-gradient(135deg, rgba(255,79,216,0.95), rgba(255,79,216,0.55));
+  border-color: rgba(255,79,216,0.55); }
+.section { padding: 22px 0 56px; }
+.kicker { color: var(--pink); font-weight: 800; letter-spacing: 1.2px; font-size: 12px; }
+.h2 { margin: 6px 0 0; font-size: 24px; }
+.p { margin: 10px 0 0; color: var(--muted); line-height: 1.7; }
+.carousel { display:flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 6px 2px 10px; }
+.slide { min-width: min(520px, 85vw); scroll-snap-align: start; border: 1px solid var(--border);
+  background: rgba(0,0,0,0.25); border-radius: 22px; overflow:hidden; }
+.slideInner { padding: 16px; }
+.placeholder { aspect-ratio: 16/9;
+  background: radial-gradient(circle at 30% 30%, rgba(255,79,216,0.22), rgba(255,255,255,0.05) 45%, rgba(0,0,0,0.35));
+  display:grid; place-items:center; font-weight: 900; letter-spacing: 2px; color: rgba(255,255,255,0.75); }
+.grid3 { display:grid; gap: 14px; grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 900px) { .grid3 { grid-template-columns: 1fr; } }
+.footer { border-top: 1px solid var(--border); padding: 18px 0; color: var(--muted); font-size: 14px; }
+.small { font-size: 13px; color: var(--muted); }
+
+.tabs { display:flex; gap: 10px; flex-wrap: wrap; }
+.tab { padding: 8px 10px; border-radius: 10px; border: 1px solid transparent; color: var(--muted); }
+.tab:hover { border-color: var(--border); color: var(--text); }
+.tabActive { border-color: rgba(255,79,216,0.55); color: var(--text); background: rgba(255,79,216,0.10); }
+
+
+/* Navigation */
+.nav{
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.10);
+}
+
+.navInner{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brandBadge{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.10);
+  background: rgba(0,0,0,0.25);
+}
+
+.brandBadgeImg{
+  filter: drop-shadow(0 0 10px rgba(255,79,216,0.45));
+  animation: kpGlow 3.2s ease-in-out infinite;
+}
+
+@keyframes kpGlow{
+  0%, 100% { filter: drop-shadow(0 0 10px rgba(255,79,216,0.45)) drop-shadow(0 0 0px rgba(176,0,255,0.0)); }
+  50% { filter: drop-shadow(0 0 16px rgba(255,79,216,0.75)) drop-shadow(0 0 10px rgba(176,0,255,0.35)); }
+}
+
+.navGrow{ flex: 1; display: flex; justify-content: center; }
+
+/* Carousel (sync accent with badge) */
+.carouselShell{
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(0,0,0,0.25);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px rgba(255,79,216,0.10), 0 10px 40px rgba(0,0,0,0.40);
+}
+.carouselTopRow{ display:flex; justify-content: space-between; align-items:center; padding: 10px 12px; }
+.carouselBtn{ width: 40px; height: 40px; border-radius: 14px; border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.06); color: var(--text); display:grid; place-items:center; }
+.carouselBtn:hover{ border-color: rgba(255,79,216,0.40); box-shadow: 0 0 0 1px rgba(255,79,216,0.18); }
+.carouselViewport{ overflow: hidden; }
+.carouselTrack{ display:flex; transition: transform 450ms ease; }
+.carouselSlide{ min-width: 100%; }
+.carouselImgWrap{ position: relative; width: 100%; aspect-ratio: 16/9; }
+.carouselDots{ display:flex; justify-content: center; gap: 8px; padding: 10px 0 12px; }
+.dot{ width: 8px; height: 8px; border-radius: 999px; background: rgba(255,255,255,0.25); border: 1px solid rgba(255,255,255,0.18); }
+.dotActive{ background: rgba(255,79,216,0.85); border-color: rgba(255,79,216,0.35); }

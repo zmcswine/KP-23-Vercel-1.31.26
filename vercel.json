@@ -1,0 +1,4 @@
+{
+  "installCommand": "yarn install --non-interactive",
+  "buildCommand": "yarn build"
+}
